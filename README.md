@@ -5,7 +5,7 @@
 **Junior Data Analyst**, Argentina 🇦🇷  
 Estudiante de Ingeniería en Sistemas (UNICEN) · Técnico en Informática  
 
-Trabajo con SQL, Python y herramientas de BI para construir pipelines, explorar datasets y comunicar hallazgos de forma clara.
+Trabajo con SQL, Python, BI y C++ para construir pipelines, explorar datasets, comunicar hallazgos de forma clara y crear/entrenar modelos de IA.
 
 ---
 
@@ -53,6 +53,16 @@ También manejo: `SQL Server` · `Tableau` · `Excel avanzado` · `Power Query`
 | [**Data Analytics Dashboard**](https://github.com/leandrogallo-dev/data-analytics-dashboard) | Dashboard de KPIs de negocio sobre +10K registros de ventas | SQL · Power BI · Excel |
 | [**SanoyFresco Sales Analytics**](https://github.com/leandrogallo-dev/sanoyfresco-sales-analytics) | Pipeline ETL completo + análisis de segmentos de clientes | SQL Server · Python · Power BI |
 | [**Global Sales Data Analytics**](https://github.com/leandrogallo-dev/Global-Sales-Data-Analytics) | Análisis global de ventas con window functions y drill-down por región | SQL · Power BI |
+
+---
+
+## 📂 Proyectos IA Models
+
+| Proyecto | Descripción |
+|----------|-------------|
+| [**GPT Avanzado (llama-style) en C++**](https://github.com/leandrogallo-dev/textModel-cpp.git) | GPT de ~5,3M de parámetros escrito desde cero, con RoPE, RMSNorm, SwiGLU y AdamW. Se entrena en CPU con Wikipedia en español. |
+| [**Vision Transformer Model de Numeros en C++**](https://github.com/leandrogallo-dev/NumberIA-cpp.git) | Vision Transformer que reconoce dígitos MNIST, con forward, backward y Adam hechos a mano. |
+| [**Mini GPT Model en C++**](https://github.com/leandrogallo-dev/ChiChaGPT-cpp.git) | ChiCha 🧉: mini GPT con tokenizador BPE propio y chat por consola, entrenado con conversaciones en español e inglés. |
 
 ---
 
