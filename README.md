@@ -66,6 +66,7 @@ También manejo: `SQL Server` · `Tableau` · `Excel avanzado` · `Power Query` 
 |----------|-------------|
 | [**RAG-eval-pgvector**](https://github.com/leandrogallo-dev/RAG-eval-pgvector.git) | Sistema **Hybrid RAG** sobre reportes financieros **SEC 10-K** usando PostgreSQL (`pgvector` + `tsvector` con RRF), FastAPI, Ollama y Streamlit, con evaluación automática (**Hit Rate@K** y **MRR**), citas estrictas y telemetría de latencia. |
 | [**GPT Avanzado (Llama-style) en C++**](https://github.com/leandrogallo-dev/textModel-cpp.git) | GPT de ~5,3M de parámetros escrito desde cero, con RoPE, RMSNorm, SwiGLU y AdamW. Se entrena en CPU con Wikipedia en español. |
+| [**Agente SQL en MCP**](https://github.com/leandrogallo-dev/sql-agent-mcp.git) | Agente Text-to-SQL con LangGraph, MCP Server, FastAPI (streaming SSE), PostgreSQL y Ollama. Incluye guardrails de solo lectura, autocorrección SQL, pytest y evaluación Execution Accuracy. |
 | [**Vision Transformer de Números en C++**](https://github.com/leandrogallo-dev/NumberIA-cpp.git) | Vision Transformer que reconoce dígitos MNIST, con forward, backward y Adam hechos a mano. |
 | [**Mini GPT Model en C++**](https://github.com/leandrogallo-dev/ChiChaGPT-cpp.git) | ChiCha 🧉: mini GPT con tokenizador BPE propio y chat por consola, entrenado con conversaciones en español e inglés (`OpenAssistant/oasst2`). |
 
