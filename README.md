@@ -1,10 +1,13 @@
-<img src="https://github.com/leandrogallo-dev/img-url-repository/blob/main/bg8.gif?raw=true" alt="banner" width="100%" height="10%">
+<img src="https://github.com/leandrogallo-dev/img-url-repository/blob/main/bg8.gif?raw=true" alt="banner" width="100%">
 
 # ꕤ Acerca de mi
 
 **AI/ML Engineering student · RAG, LLM agents & Deep Learning from scratch**
 Estudiante de Ingeniería en Sistemas (UNICEN) · Tandil, Argentina 🇦🇷
-Busco una pasantía o rol junior en AI/ML Engineering · [![CV 2026](https://shields.io)](https://enlace-a-tu-cv.pdf) · [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/galloleandro) · [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:leandrogallo698@gmail.com)
+Busco una pasantía o rol junior en AI/ML Engineering.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/galloleandro) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:leandrogallo698@gmail.com)
+### 📄 Descargar Curriculum Vitae: [![Descargar Curriculum Vitae](https://img.shields.io/badge/Descargar_CV-PDF-D32F2F?style=flat&logo=adobeacrobatreader&logoColor=white)](https://github.com/leandrogallo-dev/leandrogallo-dev/raw/main/CV_Leandro_Gallo_AI_ML.pdf)
 
 ---
 
