@@ -16,10 +16,11 @@ Busco una pasantía o rol junior en AI/ML Engineering.
 ## Proyectos destacados
 | Proyecto | Qué hace | Resultado |
 |---|---|---|
-| [RAG-eval-pgvector](https://github.com/leandrogallo-dev/RAG-eval-pgvector) | Hybrid RAG sobre reportes SEC 10-K (pgvector + RRF, FastAPI, Ollama) | Hit Rate@5 92 %, MRR 0,845, ~80 ms |
-| [sql-agent-mcp](https://github.com/leandrogallo-dev/sql-agent-mcp) | Agente Text-to-SQL con LangGraph y MCP, con guardrails de solo lectura | 87,5 % Execution Accuracy, 11 tests |
+| [RAG-eval-pgvector](https://github.com/leandrogallo-dev/RAG-eval-pgvector) | RAG vectorial e híbrido sobre reportes SEC 10-K (pgvector + RRF, FastAPI, Ollama) | Vectorial: Hit Rate@5 92 %, MRR 0,845, ~80 ms |
+| [sql-agent-mcp](https://github.com/leandrogallo-dev/sql-agent-mcp) | Agente Text-to-SQL con LangGraph y MCP, con guardrails de solo lectura | 100 % Execution Accuracy (8/8), 11 tests |
+| [NumberIA-cpp](https://github.com/leandrogallo-dev/NumberIA-cpp) | Vision Transformer con backprop propio | 95,89 % en MNIST con 29 mil parámetros |
 | [textModel-cpp](https://github.com/leandrogallo-dev/textModel-cpp) | LLM tipo LLaMA de 5,3 M de parámetros escrito en C++ | Entrenado en CPU con ~10 M de tokens |
-| [NumberIA-cpp](https://github.com/leandrogallo-dev/NumberIA-cpp) | Vision Transformer con backprop propio | 98,96 % en MNIST con 29 mil parámetros |
+
 
 
 ---
