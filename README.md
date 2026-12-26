@@ -1,4 +1,4 @@
-<img src="https://github.com/leandrogallo-dev/img-url-repository/blob/main/Banner_ChiChaGPT_fw_bw.gif?raw=true" alt="banner" width="100%">
+<img src="https://github.com/leandrogallo-dev/img-url-repository/blob/main/Banner_ChiChaGPT_compacto.gif?raw=true" alt="banner" width="100%">
 
 # ꕤ Acerca de mi
 
