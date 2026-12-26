@@ -1,20 +1,21 @@
-<img src="https://github.com/leandrogallo-dev/img-url-repository/blob/main/bg8.gif?raw=true" alt="banner" width="100%">
+<img src="https://github.com/leandrogallo-dev/img-url-repository/blob/main/bg8.gif?raw=true" alt="banner" width="100%" height="10%">
 
 # ꕤ Acerca de mi
 
-**Junior Data Analyst · Aspiring AI/ML Engineer**, Argentina 🇦🇷  
-Estudiante de Ingeniería en Sistemas (UNICEN) · Técnico en Informática  
-
-Trabajo con **SQL, Python, BI y C++** para construir pipelines de datos, desarrollar sistemas de **IA aplicada (RAG, búsqueda híbrida, APIs con FastAPI y evaluación cuantitativa)** e implementar **arquitecturas de Deep Learning desde cero**.
+**AI/ML Engineering student · RAG, LLM agents & Deep Learning from scratch**
+Estudiante de Ingeniería en Sistemas (UNICEN) · Tandil, Argentina 🇦🇷
+Busco una pasantía o rol junior en AI/ML Engineering · [CV (PDF)](link) · [LinkedIn](https://linkedin.com/in/galloleandro) · leandrogallo698@gmail.com
 
 ---
 
-## En qué estoy trabajando
+## Proyectos destacados
+| Proyecto | Qué hace | Resultado |
+|---|---|---|
+| [RAG-eval-pgvector](https://github.com/leandrogallo-dev/RAG-eval-pgvector) | Hybrid RAG sobre reportes SEC 10-K (pgvector + RRF, FastAPI, Ollama) | Hit Rate@5 92 %, MRR 0,845, ~80 ms |
+| [sql-agent-mcp](https://github.com/leandrogallo-dev/sql-agent-mcp) | Agente Text-to-SQL con LangGraph y MCP, con guardrails de solo lectura | 87,5 % Execution Accuracy, 11 tests |
+| [textModel-cpp](https://github.com/leandrogallo-dev/textModel-cpp) | LLM tipo LLaMA de 5,3 M de parámetros escrito en C++ | Entrenado en CPU con ~10 M de tokens |
+| [NumberIA-cpp](https://github.com/leandrogallo-dev/NumberIA-cpp) | Vision Transformer con backprop propio | 98,96 % en MNIST con 29 mil parámetros |
 
-- Sistemas de **IA aplicada end-to-end**: ingesta, búsqueda híbrida (`pgvector` + `tsvector`), **FastAPI**, **Ollama** y evaluación automática (**Hit Rate@K**, **MRR**)
-- Implementación y entrenamiento de **LLMs y Transformers desde cero en C++** (tokenización BPE, RoPE, SwiGLU, atención causal y optimización con OpenBLAS)
-- Proyectos de **análisis de datos y BI** (SQL Server, Python, Power BI/DAX) orientados a métricas claras y toma de decisiones
-- Formación continua en **AI Engineering & MLOps** (Docker, despliegue local de modelos, evaluación de LLMs y arquitectura de software)
 
 ---
 
@@ -57,18 +58,6 @@ Trabajo con **SQL, Python, BI y C++** para construir pipelines de datos, desarro
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 También manejo: `SQL Server` · `Tableau` · `Excel avanzado` · `Power Query` · `Docker` · `Linux (Arch)`
-
----
-
-## 📂 Proyectos destacados
-
-| Proyecto | Descripción |
-|----------|-------------|
-| [**RAG-eval-pgvector**](https://github.com/leandrogallo-dev/RAG-eval-pgvector.git) | Sistema **Hybrid RAG** sobre reportes financieros **SEC 10-K** usando PostgreSQL (`pgvector` + `tsvector` con RRF), FastAPI, Ollama y Streamlit, con evaluación automática (**Hit Rate@K** y **MRR**), citas estrictas y telemetría de latencia. |
-| [**GPT Avanzado (Llama-style) en C++**](https://github.com/leandrogallo-dev/textModel-cpp.git) | GPT de ~5,3M de parámetros escrito desde cero, con RoPE, RMSNorm, SwiGLU y AdamW. Se entrena en CPU con Wikipedia en español. |
-| [**Agente SQL en MCP**](https://github.com/leandrogallo-dev/sql-agent-mcp.git) | Agente Text-to-SQL con LangGraph, MCP Server, FastAPI (streaming SSE), PostgreSQL y Ollama. Incluye guardrails de solo lectura, autocorrección SQL, pytest y evaluación Execution Accuracy. |
-| [**Vision Transformer de Números en C++**](https://github.com/leandrogallo-dev/NumberIA-cpp.git) | Vision Transformer que reconoce dígitos MNIST, con forward, backward y Adam hechos a mano. |
-| [**Mini GPT Model en C++**](https://github.com/leandrogallo-dev/ChiChaGPT-cpp.git) | ChiCha 🧉: mini GPT con tokenizador BPE propio y chat por consola, entrenado con conversaciones en español e inglés (`OpenAssistant/oasst2`). |
 
 ---
 
